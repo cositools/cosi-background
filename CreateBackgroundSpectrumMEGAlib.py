@@ -32,7 +32,7 @@ pars = argparse.ArgumentParser(description='Create a .dat file containing '
                                + 'Simulations with MEGAlib.')
 
 pars.add_argument("-g","--geomlat",type=float,nargs='?',
-                  default=None,help="geomagnetic latitude in rad")
+                  default=-0.1,help="geomagnetic latitude in rad")
 
 pars.add_argument('-i', '--inclination', type=float, nargs='?',
                   default=0., help='Inclination of the orbit in degree [0.]')
@@ -41,10 +41,10 @@ pars.add_argument('-a', '--altitude', type=float, nargs='?',
                   default=530., help='Altitude of the orbit in km [530.]')
 
 pars.add_argument('-lat', '--latitude', type=float, nargs='?',
-                  default=None, help='Latitude of the orbit in deg [None]')
+                  default=0, help='Latitude of the orbit in deg [None]')
 
 pars.add_argument('-lon', '--longitude', type=float, nargs='?',
-                  default=None, help='longitude of the orbit in km [None]')
+                  default=180, help='longitude of the orbit in km [None]')
 
 pars.add_argument('-da', '--date', type=str, nargs='?',
                   default="2027-04-15", help='Date time of the orbit in the format yyy-mm-dd hh:min:s [2027-04-15]')
@@ -59,7 +59,7 @@ pars.add_argument('-eh', '--ehigh', type=float, nargs='?',
                   default=10, help='Log10 of the highest energy limit in keV [10]')
 
 pars.add_argument('-c', '--cutoff', type=float, nargs='?',
-                  default=None, help='Value of the geocutoff')
+                  default=12.6, help='Value of the geocutoff')
                   
 pars.add_argument('-s', '--solarmodulation', type=float, nargs='?',
                   default=520., help='solar modulation [520]')
