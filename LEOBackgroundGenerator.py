@@ -199,7 +199,7 @@ class LEOBackgroundGenerator:
 		
         a = 0.0003 + (7.0-5.0*solac)*0.001*(1-np.tanh(np.deg2rad(180-4.0*lam)))
         b = 0.0140 + (1.4-0.9*solac)*0.1*(1-np.tanh(np.deg2rad(180-3.5*lam)))
-        c = 180 - 42*(1-np.tanh(np.deg2rad(180-5.5*self.geomlat)))
+        c = 180 - 42*(1-np.tanh(np.deg2rad(180-5.5*lam)))
         d = -0.008 + (6.0-1.0*solac)*0.001*(1-np.tanh(np.deg2rad(180-4.4*lam)))
 
         Slope1 = -0.29 * np.exp(-Pressure/7.5) + 0.735
